@@ -52,7 +52,7 @@
       <div><small class="mono">What I designed</small><span>A rebuilt interaction model where semester states, auto-save and drag and drop explain themselves, used by 2,000+ students and advisors each semester.</span></div>
       <div><small class="mono">Key principle</small><span>Guide before blocking, explain when rejecting, and confirm when something important changes.</span></div>
     </div>
-    <div class="canvas"><div class="tag mono">Degree Map / Final design</div><div class="fr"><img width="4320" height="3723" src="assets/images/degree-map-hero.png" alt="Degree Map final design, main populated screen" class="zm"></div></div>
+    <div class="canvas"><div class="tag mono">Degree Map / Final design</div><div class="fr"><img width="4320" height="4017" src="assets/images/degree-map-hero.png" alt="Degree Map final design, main populated screen" class="zm"></div></div>
   </div>
 
   <section id="overview" data-t="Overview">
@@ -62,7 +62,7 @@
   </section>
 
   <section id="role" data-t="Responsibilities">
-    <div class="sh"><div class="se">My responsibilities</div><h2>Ownership across product behavior, interaction, and implementation</h2></div>
+    <div class="sh"><div class="se">My responsibilities</div><h2>Ownership across product behavior, interaction, and front-end feasibility</h2></div>
     <div class="sbody">    <div class="cards c2">
       <div class="card"><h3>Product &amp; Interaction Direction</h3><p>Turning recurring interaction failures, surfaced through long-term exposure, into prioritized decisions.</p></div>
       <div class="card"><h3>Information Architecture</h3><p>Restructuring semesters, requirements, and progress so students see their current state at a glance.</p></div>
@@ -85,7 +85,7 @@
     </div>
     <h3 style="margin:44px 0 0;font-size:15px">Same product. A different interaction model.</h3>
     <div class="cmp" id="cmp" style="--p:50%">
-      <img width="4320" height="2757" src="assets/images/degree-map-redesign.png" alt="Current, redesigned Degree Map" loading="lazy">
+      <img width="4320" height="2940" src="assets/images/degree-map-redesign.png" alt="Current, redesigned Degree Map" loading="lazy">
       <div class="top"><img width="3200" height="2130" src="assets/images/degree-map-wireframe.webp" alt="Version 1, original degree planner" loading="lazy"></div>
       <div class="hd"></div>
       <span class="lab l">Version 1: what we shipped</span><span class="lab r">Current: what students needed</span>
@@ -123,9 +123,9 @@
       <p>Completed, upcoming, and empty semesters needed distinct states, so students could orient themselves without decoding the interface.</p>
       <p class="rej"><b>Considered:</b> color-coded semester backgrounds with a legend. Rejected because a legend is one more thing to learn, and color alone fails students with color vision deficiency.</p>
       <div class="shots s3">
-        <figure><img width="1512" height="1038" src="assets/images/degree-map-semester-empty.png" alt="Empty semester state" class="zm" loading="lazy"><figcaption>Empty state: semester ready to plan</figcaption></figure>
-        <figure><img width="1512" height="1038" src="assets/images/degree-map-semester-upcoming.png" alt="Upcoming semester state" class="zm" loading="lazy"><figcaption>Upcoming state: not yet active</figcaption></figure>
-        <figure><img width="1512" height="1038" src="assets/images/degree-map-semester-locked.png" alt="Locked semester state" class="zm" loading="lazy"><figcaption>Locked state: completed semester</figcaption></figure>
+        <figure><img width="1512" height="1170" src="assets/images/degree-map-semester-empty.png" alt="Empty semester state" class="zm" loading="lazy"><figcaption>Empty state: semester ready to plan</figcaption></figure>
+        <figure><img width="1512" height="1170" src="assets/images/degree-map-semester-upcoming.png" alt="Upcoming semester state" class="zm" loading="lazy"><figcaption>Upcoming state: not yet active</figcaption></figure>
+        <figure><img width="1512" height="1170" src="assets/images/degree-map-semester-locked.png" alt="Locked semester state" class="zm" loading="lazy"><figcaption>Locked state: completed semester</figcaption></figure>
       </div>
     </div>
 
@@ -157,14 +157,14 @@
 
   <section id="a11y" data-t="Accessibility">
     <div class="sh"><div class="se">Accessibility</div><h2>A constraint from the beginning, not the end</h2></div>
-    <div class="sbody">    <p class="b">Version 1 relied heavily on color for some categories. Reviewing the interface with accessibility in mind led us to identify where color needed additional cues, particularly for important states and feedback.</p>
+    <div class="sbody">    <p class="b">Version 1 relied heavily on color for some categories. Reviewing the interface with accessibility in mind led us to identify where color needed additional cues, particularly for important states, feedback and course categories, which now carry a text label on every card.</p>
     <div class="cards c3">
       <div class="card"><h3>Semester states</h3><p>Icon, visual treatment, and text badge provide multiple signals for state.</p></div>
       <div class="card"><h3>Auto-save status</h3><p>Icon, text, and color communicate the save state redundantly.</p></div>
       <div class="card"><h3>Error states</h3><p>Specific text explains what happened and what the student should do next.</p></div>
     </div>
     <div class="imp"><h3>What we would improve next</h3><ul class="bl">
-      <li>Course category indicators currently rely on color. I'd add a non-color cue so category distinctions don't depend on color alone.</li>
+      <li>Show eligibility in the catalog itself, like “Needs CS 310”, before a student tries to drag a course.</li>
       <li>Full WCAG 2.1 AA contrast audit</li>
       <li>Testing with assistive technology and a color blindness simulator</li></ul></div></div>
   </section>
